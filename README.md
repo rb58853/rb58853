@@ -55,8 +55,8 @@ game shipped on Steam. Computer Science graduate from the University of Havana.
 
 | Paper | Summary | Links |
 |---|---|---|
-| **Image Retrieval with SAM and CLIP** (B.Sc. thesis) | Text-to-image retrieval combining SAM segmentation with CLIP embeddings | [Paper](https://rb58853.github.io/portfolio/projects/IRSImagesCLIP/IRSImagesCLIP.pdf) · [Code](https://github.com/rb58853/ML-RSI-Images) |
-| **Music Genre Classification** | CNN and RNN models on GTZAN, 75–80% accuracy | [Paper](https://rb58853.github.io/portfolio/projects/audioML/audioML.pdf) · [Code](https://github.com/science-engineering-art/mugenfier) |
+| **Image Retrieval with SAM and CLIP** (B.Sc. thesis) | Text-to-image retrieval combining SAM segmentation with CLIP embeddings | [Paper](https://portfolio.rb58853.net/projects/IRSImagesCLIP/IRSImagesCLIP.pdf) · [Code](https://github.com/rb58853/ML-RSI-Images) |
+| **Music Genre Classification** | CNN and RNN models on GTZAN, 75–80% accuracy | [Paper](https://portfolio.rb58853.net/projects/audioML/audioML.pdf) · [Code](https://github.com/science-engineering-art/mugenfier) |
 
 </details>
 
