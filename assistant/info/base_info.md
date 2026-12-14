@@ -6,8 +6,8 @@
 - **bachelor**: Computer Science
 - **university**: University of havana
 - **Citizenship**: Cuban 🇨🇺 | Spanish 🇪🇸
-- **Location**: Havana, Cuba
-- **Phone**: +53 58486223
+- **Location**: Madrid, Spain
+- **Phone**: +34 642 58 15 03
 - **Gmail**: rb58853@gmail.com
     
 ## About 
@@ -33,7 +33,7 @@ My professional interests lean towards number theory, graph theory, and the deve
     
 ## Languajes
 - Spanish (Native)
-- Engish(A2)
+- English (B2)
     
 ## Knowledge
 - Graph Theory
