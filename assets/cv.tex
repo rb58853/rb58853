@@ -6,7 +6,7 @@
 \usepackage[fontsize=11.5pt]{fontsize}
 \linespread{0.95}
 \usepackage[hidelinks]{hyperref}
-\hypersetup{pdftitle={Ra\'ul Beltr\'an G\'omez -- CV}, pdfauthor={Ra\'ul Beltr\'an G\'omez}, pdfsubject={Computer Vision and AI Engineer}}
+\hypersetup{pdftitle={Ra\'ul Beltr\'an G\'omez -- CV}, pdfauthor={Ra\'ul Beltr\'an G\'omez}, pdfsubject={AI Engineer: LLM Systems and Computer Vision}}
 \usepackage{xcolor}
 \usepackage{tabularx}
 \usepackage{enumitem}
@@ -59,16 +59,18 @@
 {\color{rulegray}\rule{\linewidth}{0.8pt}}
 
 \cvsection{Professional Summary}
-AI and software engineer with production experience in computer vision (real-time detection and pose estimation architectures, ONNX and TensorRT deployment, industrial vision) and in LLM systems (MCP servers, agents, NLP, REST APIs). Strong background in Python backends, secure integrations and cross-stack development (React, Unity), and hands-on experience in vision-guided robot control.
+AI engineer with production experience in LLM systems (MCP servers, agents, RAG) and computer vision (real-time detection, pose estimation, ONNX and TensorRT). Strong background in Python backends, secure integrations, cross-stack development (React, Unity) and vision-guided robot control.
 
 \cvsection{Experience}
 \cvjob{Promart Automatizaciones}{Madrid, Spain}{Computer Vision and AI Engineer in Industrial Robotics}{01/06/2026 -- Present}
 \begin{itemize}
   \tightitems
-  \item Built the real-time vision pipeline: CNN-based object detection, object identification and stall-number OCR, with GPU inference on TensorRT.
-  \item Owned the full model lifecycle: data labeling, augmentation, hyperparameter tuning with Optuna, ONNX/TensorRT export, mAP and latency benchmarking.
-  \item Designed the Python backend with clean architecture, FastAPI services and automated tests.
-  \item Integrated vision output with robot control through robot APIs and built a Python robot simulator for offline testing.
+  \item Built the real-time vision pipeline: CNN-based object detection, identification and OCR on TensorRT.
+  \item Owned the full model lifecycle: LLM-assisted data labeling, augmentation, hyperparameter tuning with Optuna, ONNX/TensorRT export, mAP and latency benchmarking.
+  \item Built and deployed an MCP server that gives LLM assistants read-only access to live production data and historical logs, with token authentication, allow-listed sources and secret redaction.
+  \item Developed a tool-using agent with the Claude Agent SDK for an in-house engineering editor, with custom MCP tools, a code index, a knowledge base and permission control.
+  \item Built a RAG application that drafts technical reports with an LLM from retrieved session logs, past reports and a knowledge base, with model fallback and cost tracking.
+  \item Designed the FastAPI backend, its integration with robot APIs and a robot simulator for offline testing.
 \end{itemize}
 \vspace{0.2em}
 
@@ -76,8 +78,8 @@ AI and software engineer with production experience in computer vision (real-tim
 \begin{itemize}
   \tightitems
   \item Designed and maintained MCP servers for enterprise workflows, exposing tools, resources and prompts to LLM clients, secured with OAuth 2.1 and header-based authentication.
-  \item Developed LLM agents with LangGraph orchestration for business automation workflows.
-  \item Built NLP modules for automation, including data operations, scheduling and internal query handling.
+  \item Developed LangGraph agents and NLP modules for data operations, scheduling and internal queries.
+  \item Published open-source MCP packages on PyPI: \href{https://github.com/rb58853/mcp-oauth}{mcp-oauth} (OAuth) and \href{https://github.com/rb58853/fastchat-mcp}{fastchat-mcp} (LLM chat client).
 \end{itemize}
 \vspace{0.2em}
 
@@ -85,14 +87,13 @@ AI and software engineer with production experience in computer vision (real-tim
 \begin{itemize}
   \tightitems
   \item Led end-to-end programming of Arcane Ascent (deck-building roguelike, Unity/C\#), shipped on Steam.
-  \item Integrated native Steam systems (achievements, saves), improving platform readiness and user experience.
 \end{itemize}
 \vspace{0.2em}
 
 \cvjob{Devman}{Remote (Madrid, Spain)}{NLP and Backend Developer}{10/04/2024 -- 14/10/2024}
 \begin{itemize}
   \tightitems
-  \item Designed an e-commerce assistant with NLP intent handling and product retrieval for faster discovery.
+  \item Designed an e-commerce assistant with RAG: product retrieval with embeddings and Typesense, NLP intent handling and answers generated with OpenAI GPT models.
   \item Built backend services in FastAPI, including API key security, WebSocket chat and authorization layers.
 \end{itemize}
 
@@ -108,8 +109,9 @@ AI and software engineer with production experience in computer vision (real-tim
 \cvsection{Skills}
 \textbf{Languages:} Spanish (native), English (B2).\\
 \textbf{Programming:} Python, C\#, C/C++, JavaScript/TypeScript, Assembly (MIPS).\\
-\textbf{AI/ML:} Computer Vision, PyTorch, TensorFlow, Optuna, MCP, LangGraph, LangChain, NLP, RAG.\\
+\textbf{LLM Systems:} MCP, RAG, LangGraph, LangChain, Claude Agent SDK, embeddings, LLM evals, NLP.\\
+\textbf{ML and Vision:} Computer Vision, PyTorch, TensorFlow, ONNX Runtime, TensorRT, Optuna.\\
 \textbf{Software:} FastAPI, .NET, React, PyQt6, Unity Engine, Docker, Git.\\
-\textbf{AI-assisted development:} Claude Code (advanced), agentic coding workflows, MCP tool integrations.
+\textbf{AI-assisted development:} Claude Code (advanced), agentic coding workflows.
 
 \end{document}
